@@ -1,0 +1,10 @@
+system:
+  startup_success: "**{bot.name}** の全システムが正常に稼働しています。"
+  no_permission: "この操作を実行する権限がありません。"
+  command_error: "予期しないエラーが発生しました。自動レポートが生成されました。"
+  reloaded: "設定、言語、スタイルがホットリロードされました。"
+  language_changed: "システム言語が **日本語 (JA)** に変更されました。"
+panel:
+  title: "コントロールパネル • {bot.name}"
+  welcome: "**{bot.name}** モジュラー環境へようこそ。"
+  status: "稼働中"

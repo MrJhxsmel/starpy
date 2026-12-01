@@ -1,0 +1,10 @@
+system:
+  startup_success: "All **{bot.name}** systems are operational."
+  no_permission: "You do not have permission to execute this action."
+  command_error: "An unexpected error occurred. An automatic report has been generated."
+  reloaded: "Configuration, languages, and styles hot-reloaded."
+  language_changed: "System language changed to **English (EN)**."
+panel:
+  title: "Control Panel • {bot.name}"
+  welcome: "Welcome to the **{bot.name}** modular environment."
+  status: "Operational"

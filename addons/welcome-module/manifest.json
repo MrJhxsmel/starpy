@@ -1,0 +1,7 @@
+{
+  "name": "Starpy Status & Info",
+  "version": "1.0.0",
+  "author": "Starpy Official",
+  "description": "Módulo base de demostración de interfaz lujosa",
+  "main": "index.ts"
+}

@@ -1,0 +1,10 @@
+system:
+  startup_success: "Tous les systèmes de **{bot.name}** sont opérationnels."
+  no_permission: "Vous n'avez pas la permission d'effectuer cette action."
+  command_error: "Une erreur inattendue s'est produite. Un rapport automatique a été généré."
+  reloaded: "Configuration, langues et styles rechargés à chaud."
+  language_changed: "Langue du système changée en **Français (FR)**."
+panel:
+  title: "Panneau de Contrôle • {bot.name}"
+  welcome: "Bienvenue dans l'environnement modulaire de **{bot.name}**."
+  status: "Opérationnel"

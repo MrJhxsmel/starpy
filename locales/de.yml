@@ -1,0 +1,10 @@
+system:
+  startup_success: "Alle Systeme von **{bot.name}** sind betriebsbereit."
+  no_permission: "Sie haben keine Berechtigung für diese Aktion."
+  command_error: "Ein unerwarteter Fehler ist aufgetreten. Ein automatischer Bericht wurde erstellt."
+  reloaded: "Konfiguration, Sprachen und Stile wurden neu geladen."
+  language_changed: "Systemsprache auf **Deutsch (DE)** geändert."
+panel:
+  title: "Kontrollzentrum • {bot.name}"
+  welcome: "Willkommen in der modularen Umgebung von **{bot.name}**."
+  status: "Betriebsbereit"

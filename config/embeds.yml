@@ -1,0 +1,12 @@
+# Configuracion total de mensajes y embeds (Placeholders: {user.mention}, {user.tag}, {server.name}, {server.members}, {bot.name})
+panel:
+  color: "primary"
+  title: "Panel de Control • {bot.name}"
+  description: "> Bienvenido al entorno modular de **{bot.name}**, {user.mention}.\n\n{arrow} **Servidor:** `{server.name}` (`{server.members}` miembros)\n{arrow} **Estado:** `{status}`\n{arrow} **Idioma Activo:** `{lang}`\n{arrow} **Modulos Activos:** `{modules}`\n{arrow} **Latencia API:** `{ping}ms`"
+  thumbnail: ""
+  image: ""
+
+docs:
+  color: "accent"
+  title: "Documentacion & Arquitectura • {bot.name}"
+  description: "> Guia rapida del sistema modular y configuracion.\n\n{arrow} **Configuracion:** Edita `config/config.yml` y `config/embeds.yml`\n{arrow} **Hot-Reload:** Usa `/starpy reload` para aplicar cambios sin reiniciar\n{arrow} **Addons:** Instala plugins en `/addons` usando `templates/addon-template`\n{arrow} **Backups:** Usa `/starpy backup` para respaldar tu configuracion"

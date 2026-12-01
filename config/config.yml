@@ -1,0 +1,22 @@
+bot:
+  name: Starpy
+  language: es
+  debug: true
+  auto_update:
+    enabled: true
+    backup_before_update: true
+    check_interval_hours: 24
+appearance:
+  theme: Obsidian Gold
+  colors:
+    primary: '#1E1F22'
+    accent: '#D4AF37'
+    success: '#2ECC71'
+    error: '#E05252'
+    warning: '#F1C40F'
+  footer:
+    text: Starpy • Sistema Modular Premium
+    show_timestamp: true
+telemetry:
+  error_reporting: true
+  webhook_url: ''
